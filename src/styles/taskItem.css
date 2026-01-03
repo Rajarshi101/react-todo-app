@@ -1,0 +1,49 @@
+.task-card {
+  display: grid;
+  grid-template-columns: 1fr 150px 100px;
+  align-items: center;
+  padding: 12px 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+
+.task-name {
+  font-weight: 500;
+}
+
+.task-status {
+  text-align: center;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.task-status.pending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.task-status.completed {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.task-action {
+  text-align: right;
+}
+
+.view-btn {
+  padding: 6px 12px;
+  border: 1px solid #067478;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #067478;
+  font-size: 14px;
+}
+
+.view-btn:hover {
+  background-color: #067478;
+  color: white;
+}

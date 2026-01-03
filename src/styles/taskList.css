@@ -1,0 +1,10 @@
+.task-list {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.task-list input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 15px;
+}

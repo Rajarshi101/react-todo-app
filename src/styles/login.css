@@ -1,0 +1,16 @@
+.login {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login input {
+  padding: 8px;
+}
+
+.login button {
+  padding: 8px;
+  cursor: pointer;
+}

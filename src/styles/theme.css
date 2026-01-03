@@ -1,0 +1,43 @@
+.light {
+  background-color: #f9f9f9;
+  color: #222;
+}
+
+.dark {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+/* Global element adjustments */
+.dark a {
+  color: #4dd0e1;
+}
+
+.dark input,
+.dark textarea {
+  background-color: #1e1e1e;
+  color: #f1f1f1;
+  border: 1px solid #555;
+}
+
+.dark button {
+  background-color: #333;
+  color: #f1f1f1;
+}
+
+.dark .done-btn {
+  background-color: #067478;
+}
+
+.dark .delete-btn {
+  background-color: #f75455;
+}
+
+.dark .add-task button {
+  background-color: rgb(131, 39, 216);
+}
+
+.dark .add-task button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}

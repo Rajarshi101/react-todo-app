@@ -1,0 +1,26 @@
+.dashboard {
+  display: flex;
+  min-height: 400px;
+}
+
+.dashboard aside {
+  width: 200px;
+  border-right: 1px solid #ccc;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dashboard main {
+  flex: 1;
+  padding: 20px;
+}
+
+.dashboard a {
+  text-decoration: none;
+}
+
+.dashboard a.active {
+  font-weight: bold;
+}

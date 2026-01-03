@@ -1,0 +1,24 @@
+.add-task {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.add-task input,
+.add-task textarea {
+  padding: 8px;
+}
+
+.add-task button {
+  padding: 8px;
+  cursor: pointer;
+  background-color: rgb(131, 39, 216);
+  color: white;
+}
+
+.add-task button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
